@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Scriptures</title>
+<meta name="description" content="Read and study the scriptures, with Hebrew, Greek and more behind the words.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#33130f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Scriptures">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+html,body{margin:0;height:100%;background:#33130f}
+#wait{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px;text-align:center;color:#e3b95f;font:20px/1.4 Georgia,serif}
+#wait img{width:96px;border-radius:22px}
+#bar{position:fixed;bottom:0;height:env(safe-area-inset-bottom);visibility:hidden}
+#tip{position:fixed;z-index:9;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:440px;margin:auto;box-sizing:border-box;padding:16px;border-radius:16px;background:#fbf4e4;color:#33130f;box-shadow:0 6px 30px #0008;font:16px/1.45 Georgia,serif}
+#tip[hidden]{display:none}
+#tip .t{display:flex;gap:12px;align-items:center;font-size:18px;font-weight:bold}
+#tip img{width:48px;border-radius:11px}
+#tip ol{margin:10px 0 12px;padding-left:22px}
+#tip svg{height:1.15em;vertical-align:-.2em}
+#how{margin-bottom:12px}
+#tip button{font:inherit;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid #8b1d18;background:none;color:#8b1d18}
+#tip button.go{background:#8b1d18;color:#fff;margin-right:8px}
+</style></head>
+<body>
+<div id="wait"><img src="icons/apple-touch-icon.png" alt=""><span>Opening the scriptures…</span></div>
+<div id="bar"></div>
+<div id="tip" role="dialog" aria-label="Add this app to your Home Screen" hidden>
+<div class="t"><img src="icons/apple-touch-icon.png" alt="">Add Scriptures to your Home Screen</div>
+<div id="how"></div>
+<button id="add" class="go" hidden>Install</button><button id="no">Not now</button>
+</div>
+<script>
+{
+const base=new URL('.',document.baseURI).href,$=i=>document.getElementById(i);
+window.homeBar=()=>$('bar').offsetHeight;
+const bad=m=>{const w=$('wait');if(w)w.lastElementChild.textContent='The app could not start: '+m};
+const kept={get(k){try{return localStorage.getItem(k)}catch(e){}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const inApp=navigator.standalone||matchMedia('(display-mode:standalone)').matches;
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let ask;
+function tip(){
+  if(inApp||kept.get('home-tip')||!(ios||ask))return;
+  if(ios)$('how').innerHTML='<ol><li>Tap Share <svg viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 15V2M6 6l4-4 4 4M6 10H3v12h14V10h-3"/></svg>. If you don’t see it, tap ••• first.</li><li>Tap <b>Add to Home Screen</b>. You may need to scroll or tap More.</li><li>Tap <b>Add</b>.</li></ol>Do this before you make notes. The Home Screen app keeps its own.';
+  else{$('how').innerHTML='<p>It opens like any other app and keeps the English scriptures for reading offline.</p>';$('add').hidden=false}
+  $('tip').hidden=false;
+}
+const shut=()=>{$('tip').hidden=true;kept.set('home-tip','1')};
+$('no').onclick=shut;$('add').onclick=()=>{shut();ask.prompt()};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;if(!$('wait'))tip()});
+window._flutter={loader:{loadEntrypoint(){},didCreateEngineInitializer(init){
+ init.initializeEngine({renderer:'canvaskit',canvasKitVariant:'full',canvasKitBaseUrl:base+'canvaskit/',assetBase:base,entrypointBaseUrl:base,useColorEmoji:false,fontFallbackBaseUrl:base+'none/'})
+  .then(a=>a.runApp()).then(()=>{$('wait')?.remove();setTimeout(tip,1500)}).catch(e=>bad(e));
+}}};
+addEventListener('error',e=>bad(e.message));
+if('serviceWorker'in navigator)addEventListener('load',()=>{
+  navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage('more')).catch(()=>{});
+  if(inApp)navigator.storage?.persist?.();
+});
+}
+</script><script src="main.dart.js"></script></body></html>
