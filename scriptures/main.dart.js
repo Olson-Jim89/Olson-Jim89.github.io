@@ -35404,7 +35404,7 @@ p=t.p
 i=A.b([h,new A.aJ(l+", "+k+i,null),B.P4],p)
 for(h=J.ah(j);h.t();)i.push(m.$1(h.gD()))
 h=J.av(o)
-if(h.gbO(o)){p=A.b([B.PN],p)
+if(h.gbO(o)){p=A.b([B.PO],p)
 for(h=h.ga4(o);h.t();)p.push(m.$1(h.gD()))
 B.b.M(i,p)}i.push(B.bj)
 i.push(A.la(B.Rd,B.ad3,new A.aTT(a,c),null))
@@ -119800,7 +119800,7 @@ q.push(g.$1(A.R(n,i,i,i,i,p==null?i:p.dj(1.15),B.aN,i,i)))}q=A.b([new A.lt(q)],t
 for(m=A.bkq(),l=m.length,o=0;o<m.length;m.length===l||(0,A.z)(m),++o){k=m[o]
 j=A.b([A.R(k.a,i,i,i,i,p,i,i,i)],r)
 for(k=J.ah(k.b);k.t();)j.push(g.$1(A.R(k.gD(),i,i,i,i,B.fD.pw(28,1.35),i,i,i)))
-q.push(new A.lt(j))}return A.dA(e,i,A.fd(A.b([d,B.Fm,A.bfB(new A.a0u(new A.aP(s,1,B.x,-1)),q,B.Xr,B.FD),f.$1("A dot before a character adds a w sound: \u1472 is ka, and \u147e is kwa."),f.$1("The \u201cend\u201d column has the small forms that close a syllable, like the n at the end of a word."),f.$1("One character covers a pair of sounds, such as p and b. Vowels can be short or long, and the characters here don\u2019t show which."),B.PH,f.$1("James Evans, a missionary working with Cree and Ojibwe speakers, developed these characters around 1840. Algonquin is closely related to Ojibwe."),f.$1("Algonquin communities in Quebec mostly write with Roman letters. The characters in this app follow the Eastern Ojibwe style and are converted letter by letter, so a fluent writer might spell some words differently."),f.$1("They are not ancient, and are not known to be linked to Egyptian or to the characters on the Caractors page.")],r),B.rI,i),i,i,i)}}
+q.push(new A.lt(j))}return A.dA(e,i,A.fd(A.b([d,B.Fm,A.bfB(new A.a0u(new A.aP(s,1,B.x,-1)),q,B.Xr,B.FD),f.$1("A dot before a character adds a w sound: \u1472 is ka, and \u147e is kwa."),f.$1("The \u201cend\u201d column has the small forms that close a syllable, like the n at the end of a word."),f.$1("One character covers a pair of sounds, such as p and b. Vowels can be short or long, and the characters here don\u2019t show which."),B.PI,f.$1("James Evans, a missionary working with Cree and Ojibwe speakers, developed these characters around 1840. Algonquin is closely related to Ojibwe."),f.$1("Algonquin communities in Quebec mostly write with Roman letters. The characters in this app follow the Eastern Ojibwe style and are converted letter by letter, so a fluent writer might spell some words differently."),f.$1("They are not ancient, and are not known to be linked to Egyptian or to the characters on the Caractors page.")],r),B.rI,i),i,i,i)}}
 A.axq.prototype={
 $1(a){return new A.a7(B.NC,A.el(a,null,null),null)},
 $S:702}
@@ -120115,7 +120115,7 @@ g.a=null
 if(h!=null){g.a=h
 i.push(A.dd(l,l,l,B.tZ,l,l,new A.aDu(g,a),l,l,l,"Delete",l))}k=A.dL(i,l,l,!0,!0,l,l,1,l,l,l,!1,l,!1,l,l,l,l,!0,l,l,l,l,l,k,l,l,l,1,l,!0)
 i=t.N
-i=A.b([B.PI,A.b1R(new A.aDv(m),B.VF,A.cI([m.gbU()],i),!1,i),B.er],j)
+i=A.b([B.PJ,A.b1R(new A.aDv(m),B.VF,A.cI([m.gbU()],i),!1,i),B.er],j)
 if(m.gbU()==="volumes"){s=A.b([],j)
 for(r=0;r<5;++r){q=B.TT[r]
 p=B.ce.i(0,q)
@@ -120256,7 +120256,7 @@ p=A.a9(r,r.$ti.h("C.E"))
 r=A.A(a).ok.y
 o=t.p
 r=A.b([B.Pn,A.R("A word guide, not the text of the plates. The plates are gone, so this verse\u2019s Egyptian wording is unknown.",i,i,i,i,r==null?i:r.dj(1.35),i,i,i),B.db,A.la(B.R_,B.acH,new A.ahX(a),i)],o)
-if(q.length!==0){n=A.b([B.PC,B.a0X],o)
+if(q.length!==0){n=A.b([B.PD,B.a0X],o)
 for(m=q.length,l=0;l<q.length;q.length===m||(0,A.z)(q),++l){k=q[l].c
 k.toString
 n.push(new A.x1(k,i))}B.b.M(r,n)}if(p.length!==0){n=A.b([B.P2,B.a1h,B.fA],o)
@@ -120291,7 +120291,7 @@ r=t.p
 q=A.b([B.YK,B.a_C,s.$1("Seven lines of characters survive on a page headed \u201cCaractors\u201d. Early Church members said characters like these were copied from the gold plates."),s.$1("Jerry D. Grover Jr. is an engineer, geologist and translator. In 2015 he published a translation of the page. He reads most of the characters as hieratic Egyptian and some as Demotic, with a few Mesoamerican signs."),s.$1("He translated this page only. He doesn\u2019t claim that it matches any verse in today\u2019s Book of Mormon, and thinks it may come from the lost 116 pages."),B.P7,s.$1("Standard works on Egyptian don\u2019t recognize \u201creformed Egyptian\u201d as a known script. The Egyptologists asked about the page in the 1950s did not recognize it as normal Egyptian. John Gee, an Egyptologist at Brigham Young University, has said the sample is too small to decipher."),s.$1("Nobody knows for certain that this page is the one shown to Charles Anthon."),B.Pj],r)
 for(p=this.b.x,o=0;o<2;++o){n=B.Ve[o]
 q.push(new A.a7(B.rz,A.aM(A.b([A.R(n.a,m,m,m,m,p,m,m,m),s.$1(n.b),new A.D5(n.c,m)],r),B.D,m,B.j,B.l),m))}q.push(B.a1f)
-q.push(B.PJ)
+q.push(B.PK)
 q.push(B.a0P)
 for(r=J.ah(b),p=t.P;r.t();)q.push(new A.x1(p.a(r.gD()),m))
 q.push(B.PU)
@@ -120907,9 +120907,9 @@ a.push(B.db)
 b=c.r
 if(b.length===0)B.b.M(a,A.b([B.a0I,B.fA,new A.D5(c.e,e)],p))
 else if(this.d)a.push(A.la(B.Re,B.acY,new A.amh(this,a0),e))
-else{q=A.b([B.Pw],p)
+else{q=A.b([B.Px],p)
 for(p=b.length,m=0;m<b.length;b.length===p||(0,A.z)(b),++m){o=b[m]
-q.push(new A.a7S(o.a,o.b,e))}q.push(B.PQ)
+q.push(new A.a7S(o.a,o.b,e))}q.push(B.Pw)
 for(c=c.w,b=c.length,m=0;m<c.length;c.length===b||(0,A.z)(c),++m)q.push(new A.a7W(c[m],e))
 B.b.M(a,q)}return A.aM(a,B.D,e,B.j,B.l)}}
 A.amg.prototype={
@@ -121256,7 +121256,7 @@ case"proposed":a0="A proposal by scholars, not a settled meaning."
 break
 default:a0="No agreed origin."
 break}b.push(new A.a7(B.hj,new A.aJ(a0,b1),b1))}a0=m.length===0
-if(!a0||J.jY(q)||n.i(0,"c")!=null||i!=null)b.push(B.PM)
+if(!a0||J.jY(q)||n.i(0,"c")!=null||i!=null)b.push(B.PN)
 if(!a0||J.jY(q))b.push(B.a1o)
 a1=!a0
 if(a1){a2=B.c7.eS(34)
@@ -121301,15 +121301,15 @@ b.push(A.R(c,b1,b1,b1,b1,a0==null?b1:a0.dj(1.3),b1,b1,b1))}if(s.gbO(r)||a2.gbO(q
 B.b.M(s,q)
 c=s.length
 a7=0
-for(;a7<s.length;s.length===c||(0,A.z)(s),++a7)b.push(new A.w1(b1,b1,b1,b1,B.je,new A.a7(B.NR,new A.aK(1/0,b1,new A.xl(s[a7],!1,b1),b1),b1),b1))}if(n.i(0,"f")!=null||a)b.push(B.PP)
+for(;a7<s.length;s.length===c||(0,A.z)(s),++a7)b.push(new A.w1(b1,b1,b1,b1,B.je,new A.a7(B.NR,new A.aK(1/0,b1,new A.xl(s[a7],!1,b1),b1),b1),b1))}if(n.i(0,"f")!=null||a)b.push(B.PQ)
 s=n.i(0,"f")
 a8=A.eF(A.E(s==null?"":s))
 if(a8 instanceof A.bt)b.push(new A.hS(a8,b1,b1,3,b1))
 if(a){a9=A.eF(A.E(e.i(0,"r")))
-if(a9 instanceof A.bt)b.push(new A.hS(a9,b1,b1,3,b1))}if(g.length!==0)b.push(B.PE)
+if(a9 instanceof A.bt)b.push(new A.hS(a9,b1,b1,3,b1))}if(g.length!==0)b.push(B.PF)
 for(s=t.S,s=A.fy(g,0,A.mO(12,"count",s),s),g=s.$ti,s=new A.c7(s,s.gG(0),g.h("c7<aD.E>")),g=g.h("aD.E");s.t();){n=s.d
 if(n==null)n=g.a(n)
-b.push(new A.tN(n,b3.a,b1))}if(j.length!==0)b.push(B.PB)
+b.push(new A.tN(n,b3.a,b1))}if(j.length!==0)b.push(B.PC)
 for(s=j.length,a7=0;a7<j.length;j.length===s||(0,A.z)(j),++a7)b.push(new A.tP(j[a7],p,b1))
 return A.fd(b,B.Oi,b1)},
 $S:744}
@@ -121438,7 +121438,7 @@ A.aqz.prototype={
 $2(a,b){var s,r
 t.r.a(a)
 t.j.a(b)
-s=A.b([B.PD],t.p)
+s=A.b([B.PE],t.p)
 for(r=J.ah(t.JY.a(this.a.i(0,"pl")));r.t();)s.push(new A.tP(A.Y(r.gD()),b,null))
 return A.aM(s,B.D,null,B.j,B.l)},
 $S:150}
@@ -121494,7 +121494,7 @@ if(o.i(0,"ty")!=null)k.push(A.R(A.E(o.i(0,"ty")),q,q,q,q,n.x,q,q,q))
 if(o.i(0,"t")!=null){s=A.E(o.i(0,"t"))
 r=n.y
 k.push(new A.a7(B.hj,A.R(s,q,q,q,q,r==null?q:r.dj(1.38),q,q,q),q))}if(o.i(0,"t")!=null&&!J.h(o.i(0,"x"),1))k.push(B.Ad)
-k.push(B.Py)
+k.push(B.Pz)
 if(o.i(0,"ll")==null){p=o.i(0,"ty")
 k.push(new A.aJ(B.e.c2(A.y(p==null?"":p),"Book of Mormon")||J.h(o.i(0,"x"),1)?"The location of this place has not been identified.":"Nobody is sure where this was.",q))}else k.push(A.kb(q,A.V1(A.k_(8),new A.aK(1/0,230,new A.fJ(!0,new A.xR(p,!1,q),q),q)),B.M,!1,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,new A.aqM(this,a),q,q,q,q,q,q))
 k.push(new A.bZ(A.Ke(A.E(o.i(0,"n"))),new A.aqN(),B.b2,q,t.Nb))
@@ -121761,7 +121761,7 @@ $0(){return A.ip(this.b,A.aWr(this.a.a.c,A.cU()))},
 $S:0}
 A.YR.prototype={
 B(a){var s=null
-return A.dA(A.dL(s,s,s,!0,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.ad_,s,s,s,1,s,!0),s,A.fd(A.b([B.Pd,B.a0D,B.db,A.IW(B.tP,B.FV,new A.arj(a),A.IX(s,s,B.oC,s,s,s)),B.Pz,new A.L7(new A.ark(a),s)],t.p),B.rE,s),s,s,s)}}
+return A.dA(A.dL(s,s,s,!0,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.ad_,s,s,s,1,s,!0),s,A.fd(A.b([B.Pd,B.a0D,B.db,A.IW(B.tP,B.FV,new A.arj(a),A.IX(s,s,B.oC,s,s,s)),B.PA,new A.L7(new A.ark(a),s)],t.p),B.rE,s),s,s,s)}}
 A.arj.prototype={
 $0(){return A.ip(this.a,B.zW)},
 $S:0}
@@ -122518,7 +122518,7 @@ n=$.aX()
 k=n.Q
 p.push(A.b29(10,""+B.d.au(k*100)+"%",1.8,0.8,new A.aLt(r),k))
 p.push(A.a0o(B.O,new A.aLu(r),B.acP,B.act,n.at))
-p.push(B.PF)
+p.push(B.PG)
 n=s.ghv().c
 if(n==="ot"||n==="nt"||s.ghv().grJ()){n=A.b([],o)
 for(m=0;m<9;++m){l=B.ne[m]
@@ -124715,7 +124715,7 @@ if(o.i(0,n).c==="lof")l="The Lectures on Faith were written in English."
 else l=l.c.i(0,n).grR()?"This app has no Hebrew for these books, though the Languages tab may have Greek.":"No Hebrew text of this verse exists."
 l+=" Tap a word in it to find the usual Hebrew word, then its letters."}else l=u.m
 o=q.y
-return A.fd(A.b([B.PA,A.R(l,m,m,m,m,o==null?m:o.dj(1.35),m,m,m),B.er,new A.cu(B.bv,m,m,p,m)],t.p),B.f_,m)}s.toString
+return A.fd(A.b([B.PB,A.R(l,m,m,m,m,o==null?m:o.dj(1.35),m,m,m),B.er,new A.cu(B.bv,m,m,p,m)],t.p),B.f_,m)}s.toString
 o=$.aC().c
 o===$&&A.a()
 return A.pC(m,new A.aGy(l,this.a,o.i(0,s.a).c==="ot",p,q),J.cg(r)+2,m,m,B.ji)},
@@ -124836,7 +124836,7 @@ c=new A.aJs()
 l=A.b([],k)
 if(s){j=J.av(r)
 i=j.ga7(r)?B.a1n:d
-B.b.M(l,A.b([B.PO,B.nW,B.c4,i,B.tp,c.$3$rtl(j.k5(r,new A.aJp(),t.N).b5(0," "),B.et,!0),B.a13],k))}else B.b.M(l,A.b([B.tl,B.nW,B.c4,J.kH(r)?B.a1i:d],k))
+B.b.M(l,A.b([B.PP,B.nW,B.c4,i,B.tp,c.$3$rtl(j.k5(r,new A.aJp(),t.N).b5(0," "),B.et,!0),B.a13],k))}else B.b.M(l,A.b([B.tl,B.nW,B.c4,J.kH(r)?B.a1i:d],k))
 l.push(B.Pv)
 j=q.i(0,B.cn)
 j.toString
@@ -124849,7 +124849,7 @@ s.push(new A.aJ(k.a==="esth"&&k.b===5?"The Greek tells this scene at greater len
 for(j=j.ga4(o);j.t();){h=j.gD()
 i.push(new A.GQ(h,h.d,!1,b))}B.b.M(s,A.b([new A.aK(1/0,b,A.ev(i,B.aP,6,4,b),b),B.bj,B.a0L],k))}B.b.M(l,s)}else{s=q.i(0,B.cn)
 s.toString
-B.b.M(l,A.b([B.tp,c.$3$rtl(A.H8(s),B.et,!0),B.a0Y],k))}l.push(B.PL)
+B.b.M(l,A.b([B.tp,c.$3$rtl(A.H8(s),B.et,!0),B.a0Y],k))}l.push(B.PM)
 s=q.i(0,B.e7)
 s.toString
 l.push(c.$2(s,B.oR))
@@ -125048,7 +125048,7 @@ $2(a,b){var s,r,q,p,o=null
 t.r.a(a)
 t.FZ.a(b)
 if(b==null)s=B.b2
-else{s=A.b([B.PG,new A.aJ(b.a,o)],t.p)
+else{s=A.b([B.PH,new A.aJ(b.a,o)],t.p)
 for(r=b.a8c(this.a.c.a),q=r.length,p=0;p<r.length;r.length===q||(0,A.z)(r),++p)s.push(new A.hS(r[p],o,o,3,o))
 s=A.aM(s,B.D,o,B.j,B.l)}return s},
 $S:824}
@@ -125126,7 +125126,7 @@ s=s.c
 i=$.aC().c
 i===$&&A.a()
 if(i.i(0,s.a).c==="lof")j.push(new A.a8O(s,c))
-if(k.length!==0)j.push(B.Px)
+if(k.length!==0)j.push(B.Py)
 for(s=k.length,g=0;g<k.length;k.length===s||(0,A.z)(k),++g){f=k[g]
 i=A.R(A.E(f.i(0,"n")),c,c,c,c,c,c,c,c)
 h=A.Y(f.i(0,"y"))
@@ -125241,7 +125241,7 @@ h=o==null
 g=A.mx(B.tX,A.R(h?"Write":"Edit",d,d,d,d,d,d,d,d),new A.aHF(r,a,o,s),d)
 if(h)n=B.a19
 else{n=n.ok.y
-n=A.aWC(o,n==null?d:n.dj(1.35),d,d)}n=A.b([B.Pg,l,new A.bs("My topics",k,d),i,B.PK,new A.EI(q,d),new A.bs("Note",g,d),n,new A.bs("Pictures, links and facts",A.mx(B.QX,B.acC,new A.aHG(r,a),d),d)],m)
+n=A.aWC(o,n==null?d:n.dj(1.35),d,d)}n=A.b([B.Pg,l,new A.bs("My topics",k,d),i,B.PL,new A.EI(q,d),new A.bs("Note",g,d),n,new A.bs("Pictures, links and facts",A.mx(B.QX,B.acC,new A.aHG(r,a),d),d)],m)
 q=s.e
 if(q.i(0,p)==null)n.push(B.a0V)
 q=q.i(0,p)
@@ -130673,30 +130673,30 @@ B.Ps=new A.bs("Sources",null,null)
 B.Pt=new A.bs("Latin (Vulgate)",null,null)
 B.Pu=new A.bs("Start",null,null)
 B.Pv=new A.bs("Modern Hebrew",null,null)
+B.Pw=new A.bs("What the Church and its leaders have said",null,null)
 B.n2=new A.bs("Verses",null,null)
-B.Pw=new A.bs("What the scriptures say",null,null)
-B.Px=new A.bs("When",null,null)
-B.Py=new A.bs("Where",null,null)
-B.Pz=new A.bs("Ready-made",null,null)
-B.PA=new A.bs("No Hebrew for this verse",null,null)
-B.PB=new A.bs("Places with this name",null,null)
-B.PC=new A.bs("Grover\u2019s readings",null,null)
-B.PD=new A.bs("Birth and death places",null,null)
-B.PE=new A.bs("People with this name",null,null)
-B.PF=new A.bs("Read this page in",null,null)
-B.PG=new A.bs("The same story elsewhere",null,null)
-B.PH=new A.bs("Where they come from",null,null)
+B.Px=new A.bs("What the scriptures say",null,null)
+B.Py=new A.bs("When",null,null)
+B.Pz=new A.bs("Where",null,null)
+B.PA=new A.bs("Ready-made",null,null)
+B.PB=new A.bs("No Hebrew for this verse",null,null)
+B.PC=new A.bs("Places with this name",null,null)
+B.PD=new A.bs("Grover\u2019s readings",null,null)
+B.PE=new A.bs("Birth and death places",null,null)
+B.PF=new A.bs("People with this name",null,null)
+B.PG=new A.bs("Read this page in",null,null)
+B.PH=new A.bs("The same story elsewhere",null,null)
+B.PI=new A.bs("Where they come from",null,null)
 B.tp=new A.bs("Paleo-Hebrew",null,null)
 B.tq=new A.bs("The name",null,null)
-B.PI=new A.bs("Take verses from",null,null)
-B.PJ=new A.bs("His readings",null,null)
-B.PK=new A.bs("In the topic index",null,null)
-B.PL=new A.bs("Ancient Egyptian (Coptic)",null,null)
-B.PM=new A.bs("Written forms",null,null)
-B.PN=new A.bs("Elsewhere in scripture",null,null)
-B.PO=new A.bs("Ancient Hebrew",null,null)
-B.PP=new A.bs("First appears",null,null)
-B.PQ=new A.bs("What Church leaders have said",null,null)
+B.PJ=new A.bs("Take verses from",null,null)
+B.PK=new A.bs("His readings",null,null)
+B.PL=new A.bs("In the topic index",null,null)
+B.PM=new A.bs("Ancient Egyptian (Coptic)",null,null)
+B.PN=new A.bs("Written forms",null,null)
+B.PO=new A.bs("Elsewhere in scripture",null,null)
+B.PP=new A.bs("Ancient Hebrew",null,null)
+B.PQ=new A.bs("First appears",null,null)
 B.PR=new A.bs("To review",null,null)
 B.PS=new A.bs("Text size",null,null)
 B.PT=new A.bs("Greek (Septuagint)",null,null)
